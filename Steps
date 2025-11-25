@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Step-by-Step Guide</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>My Step-by-Step Guide</h1>
+    <p class="subtitle">Follow along one step at a time 😊</p>
+  </header>
+
+  <main>
+    <section id="steps">
+      <ol id="step-list">
+        <li class="step">Step 1: Say hello 👋 — Write your name at the top.</li>
+        <li class="step">Step 2: Pick a color 🎨 — Choose a favorite color.</li>
+        <li class="step">Step 3: Draw a shape 🔺 — Draw a circle or square.</li>
+        <li class="step">Step 4: Take a photo 📸 — Take a picture of your drawing.</li>
+        <li class="step">Step 5: Share 📨 — Show it to a friend or family member.</li>
+      </ol>
+    </section>
+
+    <nav class="controls">
+      <button id="prevBtn" aria-label="Previous step">◀ Prev</button>
+      <span id="stepIndicator">Step 1 / 5</span>
+      <button id="nextBtn" aria-label="Next step">Next ▶</button>
+    </nav>
+  </main>
+
+  <footer>
+    <small>Made with ❤️ using GitHub Pages</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
